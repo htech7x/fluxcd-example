@@ -22,4 +22,4 @@ spec:
         - name: xxx
           image: nginx
           ports:
-            - containerPort: 8088
+            - containerPort: 80
