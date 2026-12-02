@@ -1,7 +1,13 @@
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: web
+---
 apiVersion: apps/v1
 kind: Deployment
 metadata:
   name: web
+  namespace: web
 spec:
   selector:
     matchLabels:
@@ -14,3 +20,5 @@ spec:
       containers:
         - name: xxx
           image: nginx
+          ports:
+            - containerPort: 8088
